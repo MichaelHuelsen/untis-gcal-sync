@@ -1,0 +1,31 @@
+# Copy to config.toml and fill in. config.toml is gitignored.
+
+timezone = "Europe/Berlin"
+
+# Optional texts (defaults shown). The calendar is named "<calendar_prefix> <kid name>";
+# if you change the prefix later, a new calendar is created and the old one is left behind.
+# German example: "Stundenplan", " (entfällt)", "Lehrer", "Unterricht".
+[labels]
+calendar_prefix = "Timetable"
+cancelled_suffix = " (cancelled)"
+teacher_label = "Teacher"
+unknown_subject = "Lesson"
+
+[[kids]]
+name = "Anna"                       # used for the calendar name: "Timetable Anna"
+server = "xyz.webuntis.com"         # from the school's WebUntis URL
+school = "my-school-name"           # the ?school=... value in the WebUntis URL
+username = "anna"
+password = "secret"
+# How to pick the timetable:
+#   "self"  -> student login, uses the logged-in user's own timetable
+#   "<id>"  -> parent/other login, uses the numeric student id (see `python sync.py students`)
+student = "self"
+
+[[kids]]
+name = "Ben"
+server = "abc.webuntis.com"
+school = "other-school"
+username = "ben"
+password = "secret"
+student = "self"

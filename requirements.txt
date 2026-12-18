@@ -1,0 +1,6 @@
+webuntis>=0.1.25
+google-api-python-client
+google-auth-oauthlib
+fastapi
+uvicorn[standard]
+httpx
